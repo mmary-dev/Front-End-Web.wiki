@@ -11,3 +11,4 @@
     * [5 Key Principles for New UX Designers](https://careerfoundry.com/en/blog/ux-design/5-key-principles-for-new-ux-designers/)
     * [User Experience of a Heartbreak](https://www.fastcompany.com/3036536/this-is-the-user-experience-of-a-heartbreak)
 * Create a Learning Log from one (or several) of this week's readings. Done ✅
+It was interesting to see the psychology behind UX. As well as the structure of the website in wireframing. There's also the importance of users, user research, and how that helps us understand how we should design a website. It helped me a lot on generating the different formats for different screens. 
