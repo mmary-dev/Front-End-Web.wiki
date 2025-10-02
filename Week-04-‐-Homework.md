@@ -9,10 +9,10 @@
 * 
 <img width="1131" height="860" alt="Screenshot 2025-10-02 at 6 13 27 PM" src="https://github.com/user-attachments/assets/c49587e7-38df-4ae9-a29a-cbd9ecb16f8f" />
 
-    * https://docs.google.com/presentation/d/1AG-TUcbq9yW3AcPox7mGlhwe-3zteiFOe3L7VHde7R0/edit?usp=sharing ✅
-    * A concise elevator pitch: What are you making? Why? Your content should be well-considered. You should be able to articulate the need for the website you will be creating. "It looks cool" is not enough of a reason
-    * A wireframe of your home page
-    * A mood board of images, inspirations, color palette, etc. that demonstrate the look and feel
-    * A basic sitemap
-    * REMEMBER: Your midterms are due two weeks from now.
+* https://docs.google.com/presentation/d/1AG-TUcbq9yW3AcPox7mGlhwe-3zteiFOe3L7VHde7R0/edit?usp=sharing ✅
+* A concise elevator pitch: What are you making? Why? Your content should be well-considered. You should be able to articulate the need for the website you will be creating. "It looks cool" is not enough of a reason
+* A wireframe of your home page
+* A mood board of images, inspirations, color palette, etc. that demonstrate the look and feel
+* A basic sitemap
+* REMEMBER: Your midterms are due two weeks from now.
 
