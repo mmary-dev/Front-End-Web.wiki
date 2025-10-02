@@ -12,7 +12,4 @@ Imagination is also part of the process! While there's hierarchy, organization, 
 Resources used:
 [Khan Academy – Intro to HTML/CSS: Making Webpages](https://www.khanacademy.org/computing/computer-programming/html-css)
 
-Note: All other Learning Logs are in each week.
-
-
-Link to your repo shared on GChat with the insructor or in Google Space.
+**Note: All other Learning Logs are in each week.**
