@@ -5,6 +5,6 @@ General Midterm check in:
 5 Learning Logs - check
 All assignments should be here in my wiki / learning logs - check
 
-FINISH YOUR MIDTERM!
+Finish Your Midterm:
 I'd love to set up office hours for using my midterm project to final project. I know there's a lot of planning and pages I need to add aside from homepage along with animations and transitions.
 I'll look for the class wiki and post the link of the midterm shortly (doing final edits).
