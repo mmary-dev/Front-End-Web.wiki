@@ -1,5 +1,8 @@
 Welcome to the Front-End-Web wiki!
 
+**Latest Update - Note: All other Learning Logs are in each week.**
+
+
 Learning Log
 
 Reflect on the introductory concepts of HTML and CSS.
