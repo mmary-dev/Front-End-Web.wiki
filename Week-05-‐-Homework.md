@@ -8,4 +8,4 @@ All assignments should be here in my wiki / learning logs - check
 Finish Your Midterm:
 I'd love to set up office hours for using my midterm project to final project. I know there's a lot of planning and pages I need to add aside from homepage along with animations and transitions.
 I currently have the foundation of the website, logo, homepage, navigation, top-right navigation, hero, footer, background, text, dropdown options, features, and style for my Midterm Project.
-I'll look for the class wiki and post the link of the midterm shortly (doing final edits).
+I'll look for the class wiki and post the link of the midterm shortly (doing final edits). Update: posted on class G Chat. Here is the new link: **https://mrycodes.github.io/aura/index.html**
