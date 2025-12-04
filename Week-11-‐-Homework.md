@@ -2,4 +2,4 @@ Assignment: Revisit your midterm project, and audit it using Axe, WAVE, Lighthou
 
 I revisited my midterm project and audited it using WAVE accessibility tool. Because it was a simpler, clean focused on disability/neurodivergence friendly website, it had little issues. I would assume if it had transitions and animations the issues would increase. I'd address them by adding ALT text to allow for the description of the animations/transitions. 
 
-Although, it 
+Although, it isn't only for disabilities, it does include them. What I learned is that when you design with one group in mind—particularly a group with specific accessibility needs—you often end up creating something that appeals to a much wider audience. Accessibility isn't only for disabilities, but it does include disability. I think it's important to be inclusive. With that it reaches bigger group. The simplicity, clarity, and thoughtful design make the experience better for everyone.
