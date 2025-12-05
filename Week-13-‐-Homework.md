@@ -1,6 +1,6 @@
 Working on final logs.
 
 Reflection<br>
-It's apparent some class can be pretty silent at times, so I've been making an effort to contribute and participate when I can, even imperfectly, as part of growth as a lifelong learner and student. And also, contribute to the learning environment and encourage others to participate. Engagement takes courage. It's a reminder of how important support and fairness are, receiving consideration as others makes a real difference in how we learn.
+It's apparent some class can be pretty silent at times, so I've been making an effort to contribute and participate when I can, even imperfectly, as part of growth as a lifelong learner and student. And also, contribute to the learning environment and encourage others to participate. Engagement takes courage. It's a reminder of how important support and fairness are, receiving consideration as others makes a real difference in learning.
 
 I've enjoyed learning in creating a website using front-end web development in this class. The organization of the class GitHub and in-class exercises has helped me in learning and referencing back to outside of class. I know AI was mentioned today. With how the industry is currently, incorporating AI in the workflow, I'm curious if there would be like a class where it can be used to compare the difference or used as an advantage to enhance a project. Anyways, I hope to learn more about front-end web development as time goes by. 
